@@ -1,0 +1,17 @@
+{
+  "source_sha256": "25554fb91c5b905f3b8ce927271fa62551537dd00e433479f5f4986c7ee38589",
+  "base_commit": "0e26043ef7055c0a55c44f77b6095423c6ca7bf8",
+  "base_html_sha256": "c50255c034161f7a09716896859a2a6785b01828f0e95b2bbb4e8dc08bcd9167",
+  "html_sha256": "e4aae04fc0c1179e604173cf6e7de22556c673aec0e4403b04582f5fbfc1a612",
+  "bytes": 34147194,
+  "atlas_bytes": 6534081,
+  "surahs": 114,
+  "verses": 6236,
+  "word_forms": 18994,
+  "shared_profiles": 6999,
+  "original_data_unchanged": true,
+  "original_scripts_preserved": true,
+  "source_modified": false,
+  "independent_web_viewer": true,
+  "external_runtime_dependencies": []
+}

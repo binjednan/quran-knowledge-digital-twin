@@ -1,0 +1,18 @@
+{
+  "source_sha256": "25554fb91c5b905f3b8ce927271fa62551537dd00e433479f5f4986c7ee38589",
+  "html_sha256": "e4aae04fc0c1179e604173cf6e7de22556c673aec0e4403b04582f5fbfc1a612",
+  "local_ui_checks": 80,
+  "local_ui_passed": true,
+  "engines": [
+    "Chrome",
+    "WebKit"
+  ],
+  "iphone_viewport": [
+    390,
+    844
+  ],
+  "physical_iphone_tested": false,
+  "external_runtime_dependencies": [],
+  "all_previous_json_data_preserved": true,
+  "meanings_owner_approved": false
+}
